@@ -1,1 +1,1 @@
-Phase 2 - Exploratory Data Analysis
+Phase 2 - Exploratory Data Analysis.
