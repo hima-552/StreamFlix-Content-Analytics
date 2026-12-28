@@ -50,3 +50,23 @@ The project uses data analysis and visualization techniques to generate business
 
 ## Project Outcome
 The project provides insights into subscriber engagement, content consumption, churn, and catalogue performance to support better business and content strategy decisions.
+
+
+
+
+## Power BI Dashboard Preview
+
+### Page 1 – Engagement Overview
+![Engagement Overview](Dashboard_Screenshots/Page1_Engagement_Overview.png)
+
+### Page 2 – Content Performance
+![Content Performance](Dashboard_Screenshots/Page2_Content_Performance.png)
+
+### Page 3 – Subscriber Insights
+![Subscriber Insights](Dashboard_Screenshots/Page3_Subscriber_Insights.png)
+
+### Page 4 – Experience
+![Experience](Dashboard_Screenshots/Page4_Experience.png)
+
+### Page 5 – Catalogue and Investment
+![Catalogue and Investment](Dashboard_Screenshots/Page5_Catalogue_Investment.png)
